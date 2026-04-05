@@ -47,11 +47,6 @@ Sync Impact Report:
 - Include licenses for code and third-party assets, and detail any health check requirements at least in a `CONTRIBUTING.md` or equivalent.
 - Rationale: clarity accelerates onboarding and reduces governance gaps.
 
-## Technology Boundaries
-
-- Approved stack: modern HTML, CSS, JavaScript/TypeScript, plus optional static site tools (e.g., Vite, Eleventy).
-- Disallowed: server-side frameworks (Next.js SSR, Django, Rails), backend databases, or long-running cloud functions as part of core app runtime.
-
 ## Development Workflow
 
 - PRs MUST include a brief checklist confirming compliance with the constitution principles.
